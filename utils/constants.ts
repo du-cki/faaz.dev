@@ -62,7 +62,7 @@ export const Friends = [
   },
   {
     name: "Vahin",
-    githubUsername: "ShadowFox88",
+    githubUsername: "LuckyVahin201",
     href: "https://vahin.dev/",
   },
 ];
